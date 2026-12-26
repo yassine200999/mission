@@ -5,7 +5,7 @@ from rest_framework import status
 from django.http import JsonResponse
 from django.shortcuts import render
 from django.views.decorators.csrf import csrf_exempt
-from serializers import TaskSerializer
+from mis.serializers import TaskSerializer
 from mis.models import Task
 from rest_framework.decorators import api_view, permission_classes,authentication_classes
 from rest_framework.permissions import AllowAny, IsAuthenticated
