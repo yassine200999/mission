@@ -70,7 +70,6 @@ TEMPLATES = [
 
 WSGI_APPLICATION = 'mission.wsgi.application'
 
-
 # Database
 # https://docs.djangoproject.com/en/4.2/ref/settings/#databases
 
@@ -84,7 +83,7 @@ DATABASES = {
         'PORT':'3306',
     }
 }
-
+AUTH_USER_MODEL = 'mis.User'
 # Password validation
 # https://docs.djangoproject.com/en/4.2/ref/settings/#auth-password-validators
 
@@ -121,7 +120,7 @@ REST_FRAMEWORK = {
         'rest_framework.parsers.MultiPartParser',
     ],
 }
-
+AUTH_USER_MODEL = 'mis.User'
 # Static files (CSS, JavaScript, Images)
 # https://docs.djangoproject.com/en/4.2/howto/static-files/
 MEDIA_URL='/media/'
