@@ -14,7 +14,7 @@ from pathlib import Path
 
 BASE_DIR = Path(__file__).resolve().parent.parent
 
-SECRET_KEY = 'django-insecure-25g47b%l6ww^8y5g4^+*soencevtlr1+w9a3un421_*2+01^o'
+SECRET_KEY = 'django-insecure-25g47b%l6ww^8y5g4^+&*soencevtlr1+w9a3un421_*2+01^o'
 DEBUG = True
 ALLOWED_HOSTS = []
 
